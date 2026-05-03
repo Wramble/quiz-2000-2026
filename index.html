@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>reveal.js</title>
+
+		<link rel="stylesheet" href="dist/reset.css">
+		<link rel="stylesheet" href="dist/reveal.css">
+		<link rel="stylesheet" href="dist/theme/blood.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="plugin/highlight/monokai.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+	</head>
+	<body>
+		<div class="bg"></div>
+		<div class="bg bg2"></div>
+		<div class="bg bg3"></div>
+
+		<div style="position: absolute;right: 0;z-index: 9999;display: inline-flex;">
+			<div style="display: grid;">
+			<button onclick="let sound = document.getElementById('audioplayer'); sound.volume = 0.2">20%</button>
+			<button onclick="let sound = document.getElementById('audioplayer'); sound.volume = 1.0">100%</button>
+			</div>
+			<audio id="audioplayer" controls loop src="media/back.mp3"></audio>
+		</div>
+
+		<div class="reveal">
+			<div class="slides">
+				<h1 style="position: fixed; top: 0px; left: 0px; " id="number"></h1>
+				<section>
+					<section>
+						<h1>Сашенькин</h1>
+						<h1>квиз</h1>
+						<h2>2000-e</h2>
+					</section>
+					<section volumehalf>
+						<h1>Темы</h1>
+						<h2 class="fragment fade-up" style="text-align: left;">1. Разминка</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">2. технологии</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">3. фильмы</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">4. музыка</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">5. Мемы</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">6. только у нас</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">7. блиц</h2>
+					</section>
+					<section>
+						<h1>Правила</h1>
+						<h2 class="fragment fade-up" style="text-align: left;">1. Не подсматривать</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">2. Не гуглить</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">3. Не шазамить</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">4. Пить побольше ваши напитки</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">5. Кушать вкусную еду</h2>
+						<h2 class="fragment fade-up" style="text-align: left;">6. Получать удовольствие</h2>
+					</section>
+				</section>
+
+				<section>
+					<section>
+						<h1>Разминка</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+						<h2 class="fade-up">лёгкие вопросы - простые ответы <br>7 вопросов - 40 секунд на ответ</h2>
+					</section>
+					<section data-auto-animate>
+						<h1>Готовы ?</h1>
+					</section>
+					<section data-auto-animate >
+						<h1>Поехали !</h1>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto start-audio volumehalf q-num="1">
+						<h2>Как назывался мобильный оператор в Беларуси, реклама которого в 2000-е ассоциировалась с фразой «Жизнь становится проще»?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="2">
+						<h2>Какой белорусский фестиваль часто ассоциировался с эстрадой, звёздами СНГ и телевизионными трансляциями летом?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="3">
+						<h2>Как называлась белорусская рок-группа, чья песня «Тры чарапахі» снова стала популярной у молодёжи в 2000-е?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="4">
+						<h2>Какой формат хранения музыки массово вытеснил кассеты в 2000-е среди молодёжи СНГ?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="5">
+						<h2>Какой бренд кнопочных телефонов считался почти «статусным» у школьников и студентов в 2000-е?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="6">
+						<h2>Какой российский телеканал ассоциировался с мультсериалами вроде «Симпсоны» и «Футурама» в 2000-е?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="7">
+						<h2>Какой белорусский бренд грузовиков регулярно побеждал на ралли «Дакар» в 2000-е?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto start-audio volumefull>
+						<h1>Дописываем и сдаём</h1>
+					</section>
+					<section volumehalf>
+						<h1>Проверяем</h1>
+					</section>
+					<section >
+						<h2>Как назывался мобильный оператор в Беларуси, реклама которого в 2000-е ассоциировалась с фразой «Жизнь становится проще»?</h2>
+					</section>
+					<section >
+						<img src="media/разминка/1.png" height="900px">
+					</section>
+					<section >
+						<h2>Какой белорусский фестиваль часто ассоциировался с эстрадой, звёздами СНГ и телевизионными трансляциями летом?</h2>
+					</section>
+					<section >
+						<img src="media/разминка/2.jpg" height="900px">
+					</section>
+					<section >
+						<h2>Как называлась белорусская рок-группа, чья песня «Тры чарапахі» снова стала популярной у молодёжи в 2000-е?</h2>
+					</section>
+					<section >
+						<img src="media/разминка/3.jpg" height="900px">
+					</section>
+					<section >
+						<h2>Какой формат хранения музыки массово вытеснил кассеты в 2000-е среди молодёжи СНГ?</h2>
+					</section>
+					<section >
+						<img src="media/разминка/4.jpg" height="900px">
+					</section>
+					<section >
+						<h2>Какой бренд кнопочных телефонов считался почти «статусным» у школьников и студентов в 2000-е?</h2>
+					</section>
+					<section >
+						<img src="media/разминка/5.png" height="900px">
+					</section>
+					<section >
+						<h2>Какой российский телеканал ассоциировался с мультсериалами вроде «Симпсоны» и «Футурама» в 2000-е?</h2>
+					</section>
+					<section >
+						<img src="media/разминка/6.png" height="900px">
+					</section>
+					<section >
+						<h2>Какой белорусский бренд грузовиков регулярно побеждал на ралли «Дакар» в 2000-е?</h2>
+					</section>
+					<section >
+						<img src="media/разминка/7.png" height="900px">
+					</section>
+					<section start-audio volumehalf>
+						<h1>Конец тура</h1>
+					</section>
+				</section>
+				<section>
+					<section>
+						<h1>технологии</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+						<h2 class="fade-up">Олды должны вспомнить. <br>7 вопросов - 40 секунд на ответ</h2>
+					</section>
+					<section data-auto-animate>
+						<h1>Готовы ?</h1>
+					</section>
+					<section data-auto-animate start-audio>
+						<h1>Поехали !</h1>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf  q-num="1">
+						<h2>Какой мессенджер с «цветочком» был главным способом общения школьников и студентов в 2000-е?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="2">
+						<h2>Какой сайт с оранжево-чёрным дизайном стал главной социальной сетью для СНГ до массового прихода других платформ?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="3">
+						<h2>Как назывался популярный белорусский интернет-портал с новостями и форумами, который читали почти все?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="4">
+						<h2>Как называлась технология передачи файлов между телефонами «по воздуху» на коротком расстоянии, которой все пользовались на переменах?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="5">
+						<h2>Как назывался культовый плеер для музыки на ПК, с «скинами» и возможностью кастомизации, который стоял почти у всех?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="6">
+						<h2>Какой формат рингтонов был особенно популярен до появления полноценных MP3-мелодий?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="7">
+						<h2>Как назывались мобильные игры, которые массово устанавливали на кнопочные телефоны в 2000-е?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto start-audio volumefull>
+						<h1>Дописываем и сдаём</h1>
+					</section>
+					<section volumehalf>
+						<h1>Проверяем</h1>
+					</section>
+					<section >
+						<h2>Какой мессенджер с «цветочком» был главным способом общения школьников и студентов в 2000-е?</h2>
+					</section>
+					<section >
+						<img src="media/технологии/1.jpg" height="900px">
+					</section>
+					<section >
+						<h2>Какой сайт с оранжево-чёрным дизайном стал главной социальной сетью для СНГ до массового прихода других платформ?</h2>
+					</section>
+					<section >
+						<img src="media/технологии/2.jpg" height="900px">
+					</section>
+					<section >
+						<h2>Как назывался популярный белорусский интернет-портал с новостями и форумами, который читали почти все?</h2>
+					</section>
+					<section >
+						<img src="media/технологии/3.jpg" height="900px">
+					</section>
+					<section >
+						<h2>Как называлась технология передачи файлов между телефонами «по воздуху» на коротком расстоянии, которой все пользовались на переменах?</h2>
+					</section>
+					<section >
+						<img src="media/технологии/4.jpg" height="900px">
+					</section>
+					<section >
+						<h2>Как назывался культовый плеер для музыки на ПК, с «скинами» и возможностью кастомизации, который стоял почти у всех?</h2>
+					</section>
+					<section >
+						<img src="media/технологии/5.png" height="900px">
+					</section>
+					<section >
+						<h2>Какой формат рингтонов был особенно популярен до появления полноценных MP3-мелодий?</h2><br>
+						<h2 class="fragment fade-up">Полифонические рингтоны</h2>
+					</section>
+					<section >
+						<h2>Как назывались мобильные игры, которые массово устанавливали на кнопочные телефоны в 2000-е?</h2>
+					</section>
+					<section >
+						<img src="media/технологии/7.svg" height="900px">
+					</section>
+					<section start-audio>
+						<h1>Конец тура</h1>
+					</section>
+				</section>
+				<section>
+					<section>
+						<h1>фильмы</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+						<h2 class="fade-up">Вопросы по культовым фильмам и мультам <br>10 вопросов - 40 секунд на ответ</h2>
+					</section>
+					<section data-auto-animate>
+						<h1>Готовы ?</h1>
+					</section>
+					<section data-auto-animate start-audio>
+						<h1>Поехали !</h1>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="1">
+						<h2>Как называется мультфильм, сюжет которого можно описать как «государственный эксперимент по уничтожению всего живого проваливается, потому что его отправили в отпуск на Гавайи»?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="2">
+						<h2>Как зовут говорящего шимпанзе из мадагаскар?</h2>
+						<img src="media/фильмы/2.webp" height="900px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="3">
+						<h2>Стоп-кадр из какого мультфильма 2004 года?</h2>
+						<img src="media/фильмы/3.png" height="900px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf start-audio q-num="4">
+						<h2>Роад трип бадди муви про самую странную службу доставки ребёнка в истории</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf stop-audio q-num="5">
+						<h2>Саундтрек к какому мультфильму?</h2>
+						<audio data-autoplay controls src="media/фильмы/5.mp3"></audio>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf start-audio q-num="6">
+						<h2>В каком фильме 2008 года актёр Роберт Дауни-младший настолько «вжился в роль», что его персонаж пошёл на радикальное изменение внешности ради метода актёрской игры, вызвавшее много обсуждений?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="7">
+						<h2>Откуда эта сцена битвы?</h2>
+						<video controls muted data-autoplay src="media/фильмы/7.mp4#t=32" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="8">
+						<h2>В каком фильме один из самых напряжённых диалогов в истории кино происходит… за стаканом молока?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="9">
+						<h2>Вы точно не найдёте фильм "Стыд и непредвзятость", но можете найти...?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="10">
+						<h2>Как называется история, где вирус распространяется не через интернет, а через очень странный видеоконтент?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto start-audio volumefull>
+						<h1>Дописываем и сдаём</h1>
+					</section>
+					<section volumehalf>
+						<h1>Проверяем</h1>
+					</section>
+					<section >
+						<h2>Как называется мультфильм, сюжет которого можно описать как «государственный эксперимент по уничтожению всего живого проваливается, потому что его отправили в отпуск на Гавайи»?</h2>
+					</section>
+					<section >
+						<img src="media/фильмы/1.jpeg" height="900px">
+					</section>
+					<section >
+						<h2>Как зовут говорящего шимпанзе из мадагаскар?</h2>
+					</section>
+					<section >
+						<img src="media/фильмы/2_.png" height="900px">
+					</section>
+					<section >
+						<h2>Стоп-кадр из какого мультфильма 2004 года?</h2>
+						<img src="media/фильмы/3.png" height="900px">
+					</section>
+					<section >
+						<img src="media/фильмы/3_.webp" height="900px">
+					</section>
+					<section >
+						<h2>Роад трип бадди муви про самую странную службу доставки ребёнка в истории</h2>
+					</section>
+					<section start-audio>
+						<img src="media/фильмы/4.jpg" height="900px">
+					</section>
+					<section stop-audio>
+						<h2>Саундтрек к какому мультфильму?</h2>
+						<audio data-autoplay controls src="media/фильмы/5.mp3#t=40"></audio>
+						<br><img class="fragment fade-up" src="media/фильмы/5_.jpg" height="900px">
+					</section>
+					<section start-audio>
+						<h2>В каком фильме 2008 года актёр Роберт Дауни-младший настолько «вжился в роль», что его персонаж пошёл на радикальное изменение внешности ради метода актёрской игры, вызвавшее много обсуждений?</h2>
+					</section>
+					<section >
+						<img src="media/фильмы/6.webp" height="900px">
+					</section>
+					<section >
+						<h2>сцена битвы из </h2>
+						<img class="fragment fade-up" src="media/фильмы/7.jpg" height="900px">
+					</section>
+					<section >
+						<h2>В каком фильме один из самых напряжённых диалогов в истории кино происходит… за стаканом молока?</h2>
+					</section>
+					<section >
+						<img src="media/фильмы/8.webp" height="900px">
+					</section>
+					<section >
+						<h2>Вы точно не найдёте фильм "Стыд и непредвзятость", но можете найти...?</h2>
+					</section>
+					<section >
+						<img src="media/фильмы/9.webp" height="900px">
+					</section>
+					<section >
+						<h2>Как называется история, где вирус распространяется не через интернет, а через очень странный видеоконтент?</h2>
+					</section>
+					<section >
+						<img src="media/фильмы/10.jpg" height="900px">
+					</section>
+					<section start-audio>
+						<h1>Конец тура</h1>
+					</section>
+				</section>
+				<section>
+					<section>
+						<h1>музыка</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+						<h2 class="fade-up">Нужно отгадать исполнителя и в клипе, и в аудио <br> 10 вопросов - 40 секунд на ответ</h2>
+					</section>
+					<section data-auto-animate>
+						<h1>Готовы ?</h1>
+					</section>
+					<section data-auto-animate >
+						<h1>Поехали !</h1>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="1">
+						<audio data-autoplay controls src="media/музыка/REFLEX - Non Stop.mp3#t=20"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/Aqua - Barbie Girl (Official Music Video) (720p_25fps_H264-128kbit_AAC).mp4#t=100" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="2">
+						<audio data-autoplay controls src="media/музыка/T9 - Ода нашей любви.mp3#t=28"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/Darude - Sandstorm (356p_25fps_H264-128kbit_AAC).mp4" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="3">
+						<audio data-autoplay controls src="media/музыка/Винтаж - Плохая девочка.mp3#t=50"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/Lou Bega - Mambo No. 5 (A Little Bit of...) (720p_30fps_AV1-128kbit_AAC).mp4#t=30" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="4">
+						<audio data-autoplay controls src="media/музыка/Инфинити - Где Ты (feat. D.I.P. Project).mp3#t=40"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/Nelly Furtado - Promiscuous (Official Music Video) ft. Timbaland (720p_24fps_H264-128kbit_AAC).mp4#t=7" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="5">
+						<audio data-autoplay controls src="media/музыка/Корни - 25 этаж.mp3#t=25"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/OK Go - Here It Goes Again (Official Music Video) (720p_24fps_H264-128kbit_AAC).mp4#t=10" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="6">
+						<audio data-autoplay controls src="media/музыка/Пропаганда - Яй-Я.mp3#t=40"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/Outkast - Hey Ya! (Official HD Video) (720p_24fps_H264-128kbit_AAC).mp4" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="7">
+						<audio data-autoplay controls src="media/музыка/Сергей Шнуров - Никого не жалко (Из к-ф -Бумер-).mp3#t=18"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/Spice Girls - Wannabe (Official Music Video) (720p_25fps_H264-128kbit_AAC).mp4#t=60" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="8">
+						<audio data-autoplay controls src="media/музыка/Серебро - Опиум.mp3#t=40"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/Sum 41 - In Too Deep (720p_24fps_H264-128kbit_AAC).mp4#t=170" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="9">
+						<audio data-autoplay controls src="media/музыка/Таня Терешина - Обломки чувств.mp3#t=30"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/The Killers - Mr. Brightside (Official Music Video) (720p_25fps_H264-128kbit_AAC).mp4#t=90" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="10">
+						<audio data-autoplay controls src="media/музыка/Фабрика - Про любовь.mp3#t=20"></audio>
+						<br><video muted controls data-autoplay src="media/музыка/The Smashing Pumpkins - Bullet With Butterfly Wings (720p_24fps_H264-128kbit_AAC).mp4" height="900px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto start-audio volumefull>
+						<h1>Дописываем и сдаём</h1>
+					</section>
+					<section volumehalf>
+						<h1>Проверяем</h1>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/Aqua - Barbie Girl (Official Music Video) (720p_25fps_H264-128kbit_AAC).mp4#t=29" height="700px"></video>
+						<h2 class="fragment fade-up">Aqua</h2>
+						<h2 class="fragment fade-up">Barbie Girl</h2>
+					</section>
+					<section stop-audio>
+						<audio data-autoplay controls src="media/музыка/REFLEX - Non Stop.mp3#t=35"></audio>
+						<h2 class="fragment fade-up">REFLEX</h2>
+						<h2 class="fragment fade-up">Non Stop</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/Darude - Sandstorm (356p_25fps_H264-128kbit_AAC).mp4#t=15" height="700px"></video>
+						<h2 class="fragment fade-up">Darude</h2>
+						<h2 class="fragment fade-up">Sandstorm</h2>
+					</section>
+					<section stop-audio>
+						<audio data-autoplay controls src="media/музыка/T9 - Ода нашей любви.mp3#t=28"></audio>
+						<h2 class="fragment fade-up">T9  </h2>
+						<h2 class="fragment fade-up">Ода нашей любви</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/Lou Bega - Mambo No. 5 (A Little Bit of...) (720p_30fps_AV1-128kbit_AAC).mp4#t=4" height="700px"></video>
+						<h2 class="fragment fade-up">Lou Bega</h2>
+						<h2 class="fragment fade-up">Mambo No. 5</h2>
+					</section>
+					<section stop-audio> 
+						<audio data-autoplay controls src="media/музыка/Винтаж - Плохая девочка.mp3#t=60"></audio>
+						<h2 class="fragment fade-up">Винтаж </h2>
+						<h2 class="fragment fade-up">Плохая девочка</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/Nelly Furtado - Promiscuous (Official Music Video) ft. Timbaland (720p_24fps_H264-128kbit_AAC).mp4" height="700px"></video>
+						<h2 class="fragment fade-up">Nelly Furtado ft. Timbaland</h2>
+						<h2 class="fragment fade-up">Promiscuous</h2>
+					</section>
+					<section stop-audio>
+						<audio data-autoplay controls src="media/музыка/Инфинити - Где Ты (feat. D.I.P. Project).mp3#t=90"></audio>
+						<h2 class="fragment fade-up">Инфинити ft. D.I.P. Project</h2>
+						<h2 class="fragment fade-up">Где Ты</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/OK Go - Here It Goes Again (Official Music Video) (720p_24fps_H264-128kbit_AAC).mp4#t=40" height="700px"></video>
+						<h2 class="fragment fade-up">OK Go</h2>
+						<h2 class="fragment fade-up">Here It Goes Again</h2>
+					</section>
+					<section stop-audio>
+						<audio data-autoplay controls src="media/музыка/Корни - 25 этаж.mp3#t=63"></audio>
+						<h2 class="fragment fade-up">Корни  </h2>
+						<h2 class="fragment fade-up">25 этаж</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/Outkast - Hey Ya! (Official HD Video) (720p_24fps_H264-128kbit_AAC).mp4#t=67" height="700px"></video>
+						<h2 class="fragment fade-up">Outkast</h2>
+						<h2 class="fragment fade-up">Hey Ya!</h2>
+					</section>
+					<section stop-audio>
+						<audio data-autoplay controls src="media/музыка/Пропаганда - Яй-Я.mp3#t=60"></audio>
+						<h2 class="fragment fade-up">Пропаганда </h2>
+						<h2 class="fragment fade-up">Яй-Я</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/Spice Girls - Wannabe (Official Music Video) (720p_25fps_H264-128kbit_AAC).mp4#t=88" height="700px"></video>
+						<h2 class="fragment fade-up">Spice Girls</h2>
+						<h2 class="fragment fade-up">Wannabe</h2>
+					</section>
+					<section stop-audio>
+						<audio data-autoplay controls src="media/музыка/Сергей Шнуров - Никого не жалко (Из к-ф -Бумер-).mp3#t=36"></audio>
+						<h2 class="fragment fade-up">Сергей Шнуров  </h2>
+						<h2 class="fragment fade-up">Никого не жалко</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/Sum 41 - In Too Deep (720p_24fps_H264-128kbit_AAC).mp4#t=36" height="700px"></video>
+						<h2 class="fragment fade-up">Sum 41</h2>
+						<h2 class="fragment fade-up">In Too Deep</h2>
+					</section>
+					<section stop-audio>
+						<audio data-autoplay controls src="media/музыка/Серебро - Опиум.mp3#t=60"></audio>
+						<h2 class="fragment fade-up">Серебро  </h2>
+						<h2 class="fragment fade-up">Опиум</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/The Killers - Mr. Brightside (Official Music Video) (720p_25fps_H264-128kbit_AAC).mp4#t=60" height="700px"></video>
+						<h2 class="fragment fade-up">The Killers</h2>
+						<h2 class="fragment fade-up">Mr. Brightside</h2>
+					</section>
+					<section stop-audio>
+						<audio data-autoplay controls src="media/музыка/Таня Терешина - Обломки чувств.mp3#t=39"></audio>
+						<h2 class="fragment fade-up">Таня Терешина</h2>
+						<h2 class="fragment fade-up"> Обломки чувств</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/музыка/The Smashing Pumpkins - Bullet With Butterfly Wings (720p_24fps_H264-128kbit_AAC).mp4" height="700px"></video>
+						<h2 class="fragment fade-up">The Smashing Pumpkins</h2>
+						<h2 class="fragment fade-up">Bullet With Butterfly Wings</h2>
+					</section>
+					<section stop-audio>
+						<audio data-autoplay controls src="media/музыка/Фабрика - Про любовь.mp3#t=27"></audio>
+						<h2 class="fragment fade-up">Фабрика  </h2>
+						<h2 class="fragment fade-up">Про любовь</h2>
+					</section>
+					<section start-audio>
+						<h1>Конец тура</h1>
+					</section>
+				</section>
+				<section>
+					<section>
+						<h1>мемы</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+						<h2 class="fade-up">Ранние мемы <br>7 вопросов - 40 секунд на ответ</h2>
+					</section>
+					<section data-auto-animate>
+						<h1>Готовы ?</h1>
+					</section>
+					<section data-auto-animate >
+						<h1>Поехали !</h1>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto start-audio volumehalf q-num="1">
+						<h2>Название мема?</h2>
+						<img src="media/мемы/1.jpg" height="900px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="2">
+						<h2>Название мема?</h2>
+						<img src="media/мемы/2.jpg" height="900px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="3">
+						<h2>Из какого сериала это лого?</h2>
+						<img src="media/мемы/3.jpg" height="900px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="4">
+						<h2>Название мема?</h2>
+						<img src="media/мемы/4.png" height="900px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf start-audio q-num="5">
+						<h2>Добавьте мысленно этому актёру парик, кепку и пририсуйте усы с бородой. Мем-паролия на кого?</h2>
+						<img src="media/мемы/5.png" height="900px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto stop-audio q-num="6">
+						<h2>Какое прозвище получил Эдуард Хиль за свой хитовый вокализ в англоязычном интернете?</h2>
+						<video controls data-autoplay src="media/мемы/6.mp4#t=30" height="500px"></video>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf start-audio q-num="7">
+						<h2>Как называется мем?</h2>
+						<img src="media/мемы/7.jpg" height="900px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto start-audio volumefull>
+						<h1>Дописываем и сдаём</h1>
+					</section>
+					<section volumehalf>
+						<h1>Проверяем</h1>
+					</section>
+					<section >
+						<img src="media/мемы/1.jpg" height="800px">
+						<h2 class="fragment fade-up">Буйный Славик (Интересная личность, Запильщик)</h2>
+					</section>
+					<section >
+						<img src="media/мемы/2.jpg" height="900px">
+					</section>
+					<section >
+						<img src="media/мемы/2_.jpg" height="900px">
+					</section>
+					<section >
+						<img src="media/мемы/3.jpg" height="900px">
+					</section>
+					<section >
+						<img src="media/мемы/3_.jpg" height="900px">
+						<h2 class="fragment fade-up">Счастливы вместе</h2>
+					</section>
+					<section >
+						<img src="media/мемы/4.png" height="900px">
+					</section>
+					<section >
+						<img src="media/мемы/4_.png" height="900px">
+					</section>
+					<section >
+						<img src="media/мемы/5.png" height="900px">
+					</section>
+					<section start-audio>
+						<img src="media/мемы/5_.png" height="900px">
+						<h2 class="fragment fade-up">Дэвид Блейн</h2>
+					</section>
+					<section stop-audio>
+						<video controls data-autoplay src="media/мемы/6.mp4#t=60" height="500px"></video>
+						<h2 class="fragment fade-up">Мистер Трололо</h2>
+					</section>
+					<section start-audio>
+						<img src="media/мемы/7.jpg" height="800px">
+						<h2 class="fragment fade-up">Летун космический (Славик незаменимый)</h2>
+					</section>
+					<section start-audio volumehalf>
+						<h1>Конец тура</h1>
+					</section>
+				</section>
+				<section>
+					<section>
+						<h1>только у нас</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+						<h2 class="fade-up">Вопросы по теме food & drinks <br>7 вопросов - 40 секунд на ответ</h2>
+					</section>
+					<section data-auto-animate>
+						<h1>Готовы ?</h1>
+					</section>
+					<section data-auto-animate start-audio>
+						<h1>Поехали !</h1>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="1">
+						<h2>Назовите напиток?</h2>
+						<img src="media/толькоУнас/1.png" height="700px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="2">
+						<h2>До 2005-го года выпускали только его напитки, но всё же это был не ОН. ОН появился Настоящий в легендарном баре универсама «Центральный» в Минске Примерно в 2005 году. Кто же ОН такой?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="3">
+						<h2>Назовите напиток?</h2>
+						<img src="media/толькоУнас/3.png" height="900px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="4">
+						<h2>Это выпускают с 1959 года и сложно найти квартиру в РБ, где не было бы этой бутылки. Хотя ему срок годности 3 года, ощущение, что это покупали на всю жизнь. Что это такое?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="5">
+						<h2>Эти конфеты брестского завода "Идеал" дети чаще недолюбливали, а родители обожали. Дайте название одного из двух видов этих конфет.</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="6">
+						<h2>Почему-то википедия не знает, что с этим словом связан известный бренд снеков. Что за бренд?</h2>
+						<img src="media/толькоУнас/6.png" height="700px">
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto volumehalf q-num="7">
+						<h2>Раньше это блюдо продавалось только в изветной сети фастфудов. Сегодня его можно найти в обычном магазине, но надо постараться ещё найти. Что это за блюдо?</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto start-audio volumefull>
+						<h1>Дописываем и сдаём</h1>
+					</section>
+					<section volumehalf>
+						<h1>Проверяем</h1>
+					</section>
+					<section >
+						<img src="media/толькоУнас/1.png" height="700px">
+					</section>
+					<section >
+						<img src="media/толькоУнас/1_.jpg" height="700px">
+					</section>
+					<section >
+						<h2>До 2005-го года выпускали только его напитки, но всё же это был не ОН. ОН появился Настоящий в легендарном баре универсама «Центральный» в Минске Примерно в 2005 году. Кто же ОН такой?</h2>
+						<h2 class="fragment fade-up">квас</h2>
+					</section>
+					<section >
+						<img src="media/толькоУнас/3.png" height="700px">
+					</section>
+					<section >
+						<img src="media/толькоУнас/3_.jpg" height="700px">
+					</section>
+					<section >
+						<h2>Это выпускают с 1959 года и сложно найти квартиру в РБ, где не было бы этой бутылки. Хотя ему срок годности 3 года, ощущение, что это покупали на всю жизнь. Что это такое?</h2>
+					</section>
+					<section >
+						<img src="media/толькоУнас/4_.jpg" height="700px">
+					</section>
+					<section >
+						<h2>Эти конфеты брестского завода "Идеал" дети чаще недолюбливали, а родители обожали. Дайте название одного из двух видов этих конфет.</h2>
+					</section>
+					<section >
+						<img src="media/толькоУнас/5_.jpg" height="700px">
+					</section>
+					<section >
+						<img src="media/толькоУнас/6.png" height="700px">
+					</section>
+					<section >
+						<img src="media/толькоУнас/6_.png" height="700px">
+					</section>
+					<section >
+						<h2>Раньше это блюдо продавалось только в изветной сети фастфудов. Сегодня его можно найти в обычном магазине, но надо постараться ещё найти. Что это за блюдо?</h2>
+					</section>
+					<section >
+						<img src="media/толькоУнас/7_.jpg" height="700px">
+						<h2 class="fragment fade-up">златка</h2>
+					</section>
+					<section start-audio>
+						<h1>Конец тура</h1>
+					</section>
+				</section>
+				<section>
+					<section>
+						<h1>блиц</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+					</section>
+					<section data-auto-animate>
+						<h1>Правила тура</h1>
+						<h2 class="fade-up">вопросы по играм. <br>7 вопросов - 10 секунд на ответ</h2>
+					</section>
+					<section data-auto-animate>
+						<h1>Готовы ?</h1>
+					</section>
+					<section data-auto-animate >
+						<h1>Поехали !</h1>
+					</section>
+					<section data-autoslide="10000" data-autoslide-auto start-audio volumehalf q-num="1">
+						<h2>абсолютный король шутеров в компьютерных клубах нулевых</h2>
+					</section>
+					<section data-autoslide="10000" data-autoslide-auto volumehalf q-num="2">
+						<h2>стратегия «на века»</h2>
+					</section>
+					<section data-autoslide="10000" data-autoslide-auto volumehalf q-num="3">
+						<h2>каждый хотя бы раз в жизни играл в одну из 25-и гонок этой серии</h2>
+					</section>
+					<section data-autoslide="10000" data-autoslide-auto volumehalf q-num="4">
+						<h2>чаще всего именно эту игру предустанавливали на кнопочные телефоны</h2>
+					</section>
+					<section data-autoslide="10000" data-autoslide-auto volumehalf q-num="5">
+						<h2>странная вариация "шариков" с жабой</h2>
+					</section>
+					<section data-autoslide="10000" data-autoslide-auto volumehalf q-num="6">
+						<h2>"том и джерри", но с людьми</h2>
+					</section>
+					<section data-autoslide="10000" data-autoslide-auto volumehalf q-num="7">
+						<h2>от клетки до космоса</h2>
+					</section>
+					<section data-autoslide="40000" data-autoslide-auto start-audio volumefull>
+						<h1>Дописываем и сдаём</h1>
+					</section>
+					<section volumehalf>
+						<h1>Проверяем</h1>
+					</section>
+					<section >
+						<h2>абсолютный король шутеров в компьютерных клубах нулевых</h2>
+					</section>
+					<section >
+						<img src="media/блиц/1.jpg" height="900px">
+					</section>
+					<section >
+						<h2>стратегия «на века»</h2>
+					</section>
+					<section >
+						<img src="media/блиц/2.jpg" height="900px">
+					</section>
+					<section >
+						<h2>каждый хотя бы раз в жизни играл в одну из 25-и гонок этой серии</h2>
+					</section>
+					<section >
+						<img src="media/блиц/3.jpeg" height="900px">
+					</section>
+					<section >
+						<h2>чаще всего именно эту игру предустанавливали на кнопочные телефоны</h2>
+					</section>
+					<section >
+						<img src="media/блиц/4.avif" height="900px">
+					</section>
+					<section >
+						<h2>странная вариация "шариков" с жабой</h2>
+					</section>
+					<section >
+						<img src="media/блиц/5.jpeg" height="900px">
+					</section>
+					<section >
+						<h2>"том и джерри", но с людьми</h2>
+					</section>
+					<section >
+						<img src="media/блиц/6.png" height="900px">
+					</section>
+					<section >
+						<h2>от клетки до космоса</h2>
+					</section>
+					<section >
+						<img src="media/блиц/7.jpg" height="900px">
+					</section>
+					<section start-audio volumehalf>
+						<h1>Конец тура</h1>
+					</section>
+				</section>
+				
+				<section>
+					<section>
+						<h1>подсчет очков</h1>
+					</section>
+				</section>
+				<section>
+					<section>
+						<h1>награждение</h1>
+					</section>
+				</section>
+				<section style="text-align: left;">
+					<h1>THE END ?</h1>
+					<p> <br> </p>
+				</section>
+			</div>	
+		</div>
+
+		<script src="dist/reveal.js"></script>
+		<script src="plugin/notes/notes.js"></script>
+		<script src="plugin/markdown/markdown.js"></script>
+		<script src="plugin/highlight/highlight.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				width: 1920,
+				height: 1080,
+
+				hash: true,
+			});
+		</script>
+	</body>
+</html>
