@@ -829,6 +829,8 @@
 			});
 
 			document.addEventListener("DOMContentLoaded", () => {
+				let count = 0;
+
 				const medias = document.querySelectorAll('audio, video');
 
 				medias.forEach(element => {
@@ -842,6 +844,11 @@
 
 					r.onload = function() {
 						element.src = URL.createObjectURL(r.response) + '#t=' + timestamp;
+
+						count++;
+						if (count == medias.length) {
+							alert('Ready!');
+						}
 					};
 
 					r.send();
