@@ -3,6 +3,8 @@ import { isMobile } from '../utils/device.js'
 
 import fitty from 'fitty';
 
+const AUDIO_FADE_SECONDS = 1;
+
 /**
  * Handles loading, unloading and playback of slide
  * content such as images, videos and iframes.
@@ -14,7 +16,125 @@ export default class SlideContent {
 		this.Reveal = Reveal;
 
 		this.startEmbeddedIframe = this.startEmbeddedIframe.bind( this );
+		this.startEmbeddedMedia = this.startEmbeddedMedia.bind( this );
+		this.audioFadeFrames = new WeakMap();
+		this.audioFadeTimeouts = new WeakMap();
 
+	}
+
+	shouldFadeAudio( element ) {
+		return element.tagName === 'AUDIO' && element.id !== 'audioplayer';
+	}
+
+	stopAudioFade( element ) {
+		let frame = this.audioFadeFrames.get( element );
+		let timeout = this.audioFadeTimeouts.get( element );
+
+		if( frame ) {
+			cancelAnimationFrame( frame );
+			this.audioFadeFrames.delete( element );
+		}
+
+		if( timeout ) {
+			clearTimeout( timeout );
+			this.audioFadeTimeouts.delete( element );
+		}
+	}
+
+	fadeAudioTo( element, targetVolume, callback ) {
+		this.stopAudioFade( element );
+
+		let startVolume = element.volume;
+		let startedAt = performance.now();
+		let duration = AUDIO_FADE_SECONDS * 1000;
+
+		let fade = () => {
+			let progress = Math.min( ( performance.now() - startedAt ) / duration, 1 );
+			element.volume = startVolume + ( ( targetVolume - startVolume ) * progress );
+
+			if( progress < 1 ) {
+				this.audioFadeFrames.set( element, requestAnimationFrame( fade ) );
+			}
+			else {
+				element.volume = targetVolume;
+				this.audioFadeFrames.delete( element );
+				if( typeof callback === 'function' ) callback();
+			}
+		};
+
+		fade();
+	}
+
+	fadeAudioIn( element ) {
+		if( !this.shouldFadeAudio( element ) ) {
+			return element.play();
+		}
+
+		let targetVolume = parseFloat( element.dataset.audioFadeVolume || element.volume || 1 );
+		element.dataset.audioFadeVolume = targetVolume;
+		element.volume = 0;
+
+		let promise = element.play();
+		this.fadeAudioTo( element, targetVolume );
+		this.scheduleAudioFadeOut( element );
+
+		return promise;
+	}
+
+	fadeAudioOut( element ) {
+		if( !this.shouldFadeAudio( element ) ) {
+			element.pause();
+			return;
+		}
+
+		let targetVolume = parseFloat( element.dataset.audioFadeVolume || element.volume || 1 );
+		element.dataset.audioFadeVolume = targetVolume;
+
+		if( element.paused ) {
+			this.stopAudioFade( element );
+			element.volume = targetVolume;
+			return;
+		}
+
+		this.fadeAudioTo( element, 0, () => {
+			element.pause();
+			element.volume = targetVolume;
+		} );
+	}
+
+	getAutoSlideDuration( element ) {
+		let slide = closest( element, 'section.present' );
+
+		if( slide ) {
+			let fragment = slide.querySelector( '.current-fragment[data-autoslide]' );
+			let fragmentAutoSlide = fragment ? fragment.getAttribute( 'data-autoslide' ) : null;
+			let slideAutoSlide = slide.getAttribute( 'data-autoslide' );
+			let parentAutoSlide = slide.parentNode ? slide.parentNode.getAttribute( 'data-autoslide' ) : null;
+			let autoSlide = fragmentAutoSlide || slideAutoSlide || parentAutoSlide;
+
+			if( autoSlide ) {
+				return parseInt( autoSlide, 10 );
+			}
+		}
+
+		let configAutoSlide = this.Reveal.getConfig().autoSlide;
+		return typeof configAutoSlide === 'number' ? configAutoSlide : 0;
+	}
+
+	scheduleAudioFadeOut( element ) {
+		if( !this.shouldFadeAudio( element ) ) return;
+
+		let autoSlideDuration = this.getAutoSlideDuration( element );
+		let fadeStartDelay = Math.max( autoSlideDuration - ( AUDIO_FADE_SECONDS * 1000 ), 0 );
+
+		if( autoSlideDuration > 0 ) {
+			let timeout = setTimeout( () => {
+				this.audioFadeTimeouts.delete( element );
+				this.fadeAudioOut( element );
+			}, fadeStartDelay );
+
+			this.audioFadeTimeouts.set( element, timeout );
+		}
 	}
 
 	/**
@@ -318,7 +438,7 @@ export default class SlideContent {
 					// Mobile devices never fire a loaded event so instead
 					// of waiting, we initiate playback
 					else if( isMobile ) {
-						let promise = el.play();
+						let promise = this.fadeAudioIn( el );
 
 						// If autoplay does not work, ensure that the controls are visible so
 						// that the viewer can start the media on their own
@@ -390,7 +510,7 @@ export default class SlideContent {
 			if( event.target.paused || event.target.ended ) {
 				const tmp = event.target.src.split('#')[1]
 				event.target.currentTime = tmp ? tmp.split('=')[1] : 0;
-				event.target.play();
+				this.fadeAudioIn( event.target );
 			}
 		}
 
@@ -461,7 +581,7 @@ export default class SlideContent {
 			queryAll( element, 'video, audio' ).forEach( el => {
 				if( !el.hasAttribute( 'data-ignore' ) && typeof el.pause === 'function' ) {
 					el.setAttribute('data-paused-by-reveal', '');
-					el.pause();
+					this.fadeAudioOut( el );
 				}
 			} );
 
