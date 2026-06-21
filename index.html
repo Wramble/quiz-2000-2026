@@ -847,7 +847,9 @@
 
 						count++;
 						if (count == medias.length) {
-							alert('Ready!');
+							if (window.location.hostname != "localhost") {
+								alert('Ready!');
+							}
 						}
 					};
 
